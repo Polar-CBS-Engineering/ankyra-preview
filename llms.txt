@@ -1,0 +1,19 @@
+# Ankyra Reklam
+
+> Ankara Mamak'taki Ankyra Reklam; cephe tabelası, totem, kutu harf, yönlendirme sistemleri, araç kaplama ve bina giydirme işleri yapar.
+
+## tr
+
+- [Ankara'da tabela, totem ve pano imalatı](https://polar-cbs-engineering.github.io/ankyra-preview/tr/): Ankara Mamak'taki Ankyra Reklam; cephe tabelası, totem, kutu harf, yönlendirme sistemleri, araç kaplama ve bina giydirme işleri yapar.
+
+## en
+
+- [Signs, totems and billboards made in Ankara](https://polar-cbs-engineering.github.io/ankyra-preview/en/): Ankyra Reklam in Mamak, Ankara makes facade signs, totems, channel letters and wayfinding systems, and handles vehicle and building wraps.
+
+## ar
+
+- [تصنيع اللافتات والتوتم واللوحات الإعلانية في أنقرة](https://polar-cbs-engineering.github.io/ankyra-preview/ar/): تصنع Ankyra Reklam في حي ماماك بأنقرة لافتات الواجهات والتوتم والحروف البارزة وأنظمة اللافتات الإرشادية، وتنفذ تغليف السيارات والمباني.
+
+## de
+
+- [Schilder, Werbepylonen und Werbetafeln aus Ankara](https://polar-cbs-engineering.github.io/ankyra-preview/de/): Ankyra Reklam in Mamak, Ankara, fertigt Fassadenschilder, Werbepylonen, Leuchtbuchstaben und Leitsysteme und übernimmt Fahrzeug- und Gebäudefolierung.
