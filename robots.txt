@@ -1,0 +1,3 @@
+# Önizleme derlemesi — dizine eklenmez (ADR-0023)
+User-agent: *
+Disallow: /
