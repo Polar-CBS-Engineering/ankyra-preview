@@ -1,0 +1,37 @@
+/* ÜRETİLDİ — elle düzenleme. Kaynak: tokens/*.tokens.json (site-gates tokens-build) */
+:root {
+  --color-paper-default: oklch(0.995 0.002 120);
+  --color-paper-fill: oklch(0.965 0.012 122);
+  --color-line-default: oklch(0.3 0.055 135);
+  --color-line-thin: oklch(0.62 0.04 130);
+  --color-ink-default: oklch(0.25 0.045 135);
+  --color-ink-muted: oklch(0.43 0.04 135);
+  --color-lime-default: oklch(0.87 0.185 118);
+  --type-family-body: "Libre Franklin", "Segoe UI", sans-serif;
+  --type-family-heading: "Zilla Slab", Rockwell, serif;
+  --type-size-sm: 0.9375rem;
+  --type-size-body: clamp(1rem, 0.97rem + 0.18vw, 1.125rem);
+  --type-size-lead: clamp(1.1875rem, 1.05rem + 0.6vw, 1.5rem);
+  --type-size-h3: clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem);
+  --type-size-h2: clamp(1.875rem, 1.5rem + 1.6vw, 2.875rem);
+  --type-size-h1: clamp(2.5rem, 1.6rem + 3.6vw, 4.75rem);
+  --type-leading-body: 1.55;
+  --type-leading-heading: 1.06;
+  --type-weight-heading: 600;
+  --type-weight-strong: 650;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+  --radius-ui: 0px;
+  --layout-max: 92rem;
+  --layout-measure: 38rem;
+  --layout-gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --layout-target: 44px;
+  --motion-fast: 160ms;
+}
