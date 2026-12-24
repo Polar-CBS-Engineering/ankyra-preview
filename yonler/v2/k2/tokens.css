@@ -1,0 +1,13 @@
+/* ÜRETİLDİ — elle düzenleme. Kaynak: tokens/*.tokens.json (site-gates tokens-build) */
+:root {
+  --color-levha-mavi: oklch(0.45 0.15 256);
+  --color-levha-mavi-koyu: oklch(0.38 0.13 256);
+  --color-levha-yesil: oklch(0.47 0.12 152);
+  --color-levha-beyaz: oklch(0.985 0.002 250);
+  --color-levha-soluk: oklch(0.9 0.03 256);
+  --color-ink-default: oklch(0.25 0.04 256);
+  --color-ink-muted: oklch(0.47 0.02 256);
+  --type-family-levha: Overpass, system-ui, sans-serif;
+  --space-kenar: 3rem;
+  --space-kenar-dar: 1rem;
+}
