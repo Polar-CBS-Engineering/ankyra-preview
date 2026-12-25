@@ -1,0 +1,17 @@
+/* ÜRETİLDİ — elle düzenleme. Kaynak: tokens/*.tokens.json (site-gates tokens-build) */
+:root {
+  --color-paper-default: oklch(0.962 0.005 235);
+  --color-ink-default: oklch(0.24 0.012 250);
+  --color-ink-muted: oklch(0.45 0.012 250);
+  --color-line-default: oklch(0.58 0.012 250);
+  --color-accent-default: oklch(0.42 0.045 240);
+  --color-accent-on: oklch(0.975 0.004 235);
+  --type-family-display: Overpass, sans-serif;
+  --type-family-body: Newsreader, serif;
+  --line-width: 1px;
+  --space-xs: 8px;
+  --space-s: 16px;
+  --space-m: 24px;
+  --space-l: 40px;
+  --space-xl: 64px;
+}
