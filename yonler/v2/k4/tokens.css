@@ -1,0 +1,28 @@
+/* ÜRETİLDİ — elle düzenleme. Kaynak: tokens/*.tokens.json (site-gates tokens-build) */
+:root {
+  --color-alu-default: oklch(0.895 0.006 235);
+  --color-alu-light: oklch(0.95 0.004 235);
+  --color-alu-deep: oklch(0.83 0.007 235);
+  --color-sac-default: oklch(0.24 0.004 250);
+  --color-sac-muted: oklch(0.42 0.006 250);
+  --color-led-default: oklch(0.975 0.004 235);
+  --color-led-muted: oklch(0.78 0.006 235);
+  --color-sinyal-default: oklch(0.87 0.165 96);
+  --type-family-ad: Newsreader, Georgia, serif;
+  --type-family-metin: Archivo, system-ui, sans-serif;
+  --type-size-name: clamp(2.75rem, 1.2rem + 5.4vw, 5.375rem);
+  --type-size-hizmet: clamp(2.25rem, 1rem + 4.4vw, 4.5rem);
+  --type-size-orta: clamp(1.75rem, 1.2rem + 1.9vw, 2.75rem);
+  --type-size-h1: clamp(1.625rem, 1.4rem + 0.6vw, 1.875rem);
+  --type-size-tanim: clamp(1.0625rem, 0.95rem + 0.4vw, 1.1875rem);
+  --type-size-body: 1.0625rem;
+  --type-size-small: 0.9375rem;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2.5rem;
+  --space-6: 4rem;
+  --space-7: clamp(4rem, 2rem + 5vw, 7rem);
+  --space-edge: clamp(1.25rem, 0.5rem + 3.4vw, 3rem);
+}

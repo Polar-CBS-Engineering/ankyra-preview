@@ -1,0 +1,33 @@
+/* ÜRETİLDİ — elle düzenleme. Kaynak: tokens/*.tokens.json (site-gates tokens-build) */
+:root {
+  --color-levha-default: oklch(0.44 0.15 258);
+  --color-levha-koyu: oklch(0.36 0.13 258);
+  --color-levha-metin-ikincil: oklch(0.91 0.035 258);
+  --color-levha-cizgi: oklch(0.86 0.05 258);
+  --color-kagit-default: oklch(0.99 0.003 250);
+  --color-notr-default: oklch(0.935 0.006 250);
+  --color-notr-cizgi: oklch(0.84 0.01 250);
+  --color-murekkep-default: oklch(0.23 0.02 258);
+  --color-murekkep-ikincil: oklch(0.45 0.02 258);
+  --color-odak-kagit: oklch(0.23 0.02 258);
+  --color-odak-levha: oklch(0.99 0.003 250);
+  --type-family-ana: "Schibsted Grotesk", Arial, sans-serif;
+  --type-weight-govde: 400;
+  --type-weight-orta: 600;
+  --type-weight-kapi: 700;
+  --type-weight-baslik: 800;
+  --type-size-kucuk: 0.9375rem;
+  --type-size-govde: 1.0625rem;
+  --type-size-iri: 1.375rem;
+  --type-size-kapi: 1.625rem;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --layout-kapi-sutun: 36rem;
+  --layout-olcu: 38rem;
+}

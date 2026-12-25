@@ -1,0 +1,45 @@
+/* ÜRETİLDİ — elle düzenleme. Kaynak: tokens/*.tokens.json (site-gates tokens-build) */
+:root {
+  --color-night-default: oklch(0.2 0.022 155);
+  --color-night-wall: oklch(0.265 0.026 155);
+  --color-night-line: oklch(0.4 0.03 155);
+  --color-light-default: oklch(0.97 0.02 100);
+  --color-light-muted: oklch(0.82 0.02 120);
+  --color-light-glow: oklch(0.98 0.02 95 / 0.34);
+  --color-light-halo: oklch(0.97 0.02 95 / 0.16);
+  --color-light-walllit: oklch(0.44 0.02 140);
+  --color-lime-default: oklch(0.86 0.19 118);
+  --color-day-default: oklch(0.95 0.012 110);
+  --color-day-ink: oklch(0.24 0.03 155);
+  --color-day-muted: oklch(0.42 0.03 155);
+  --color-metal-face: oklch(0.9 0.07 90);
+  --color-metal-edge: oklch(0.58 0.08 80);
+  --color-metal-side: oklch(0.4 0.06 75);
+  --type-family-body: "Encode Sans", "Segoe UI", sans-serif;
+  --type-family-heading: "Encode Sans", "Segoe UI", sans-serif;
+  --type-size-sm: 0.9375rem;
+  --type-size-body: clamp(1rem, 0.97rem + 0.18vw, 1.125rem);
+  --type-size-lead: clamp(1.1875rem, 1.05rem + 0.55vw, 1.5rem);
+  --type-size-h3: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
+  --type-size-h2: clamp(1.625rem, 1.25rem + 1.5vw, 2.5rem);
+  --type-size-h1: clamp(1.875rem, 1.3rem + 2.5vw, 3.5rem);
+  --type-leading-body: 1.55;
+  --type-leading-heading: 1.08;
+  --type-weight-heading: 750;
+  --type-weight-strong: 650;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+  --radius-ui: 3px;
+  --layout-max: 96rem;
+  --layout-measure: 38rem;
+  --layout-gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --layout-target: 44px;
+  --motion-fast: 160ms;
+}

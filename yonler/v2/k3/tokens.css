@@ -1,0 +1,34 @@
+/* ÜRETİLDİ — elle düzenleme. Kaynak: tokens/*.tokens.json (site-gates tokens-build) */
+:root {
+  --color-masa-default: oklch(0.972 0.004 235);
+  --color-masa-koyu: oklch(0.93 0.006 235);
+  --color-film-default: oklch(0.15 0 0);
+  --color-film-yazi: oklch(0.8 0.01 235);
+  --color-film-delik: oklch(0.5 0.006 235);
+  --color-murekkep-default: oklch(0.21 0.012 255);
+  --color-murekkep-ikincil: oklch(0.45 0.012 255);
+  --color-kalem-default: oklch(0.56 0.21 28);
+  --type-family-metin: "Instrument Sans", sans-serif;
+  --type-size-dev: clamp(3.1rem, 1rem + 5.9vw, 6.25rem);
+  --type-size-dizin: clamp(2rem, 1rem + 2.8vw, 3.5rem);
+  --type-size-baslik: clamp(1.75rem, 1rem + 2vw, 2.75rem);
+  --type-size-ara: 1.25rem;
+  --type-size-metin: 1.0625rem;
+  --type-size-kucuk: 0.9375rem;
+  --type-size-altyazi: 0.8125rem;
+  --type-size-kenar: 0.6875rem;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2.25rem;
+  --space-7: 3.5rem;
+  --space-8: 5rem;
+  --space-9: 7.5rem;
+  --film-kenar: clamp(14px, 1.4vw, 20px);
+  --film-uc: 12px;
+  --film-ara: 6px;
+  --film-kare-telefon: 70px;
+  --film-kare-sinir: 150px;
+}
